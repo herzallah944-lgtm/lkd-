@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الإدارة | نار وحطب</title>
+<meta name="description" content="نار وحطب – مطعم مشويات وشاورما على جمر الحطب في غزة.">
+<meta name="color-scheme" content="light">
+<link rel="preload" href="assets/fonts/thmanyah-regular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="admin">
+<div id="loader" role="status" aria-label="جارٍ التحميل"><div class="pulse"><svg class="fl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"/></svg></div><p>جارٍ التحميل…</p><div class="pbar"><i></i></div></div>
+
+<main class="wrap sec"><div class="row between"><h1>لوحة الإدارة</h1><a href="index.html" class="btn">عرض الموقع</a></div>
+<p class="card mu">هذه لوحة تعمل داخل متصفحك فقط. عدّل المنيو أو البيانات، ثم نزّل الملف الناتج واستبدل به الملف نفسه في مجلد <b dir="ltr">data/</b> وارفعه إلى الاستضافة.</p>
+<div class="card stack"><div class="row between"><h2>المنيو</h2><div class="row"><button id="addItem" class="btn">إضافة وجبة</button><button id="dlMenu" class="btn gold">تنزيل menu.js</button></div></div><div class="tw"><table><thead><tr><th>الوجبة</th><th>التصنيف</th><th>السعر ₪</th><th>الوصف</th><th>متاح</th><th></th></tr></thead><tbody id="atb"></tbody></table></div></div>
+<form id="cfg" class="card stack"><div class="row between"><h2>إعدادات المطعم</h2><button class="btn gold" type="submit">تنزيل config.js</button></div>
+<label>رقم واتساب (بصيغة دولية بدون +)<input class="in" name="whatsapp" dir="ltr"></label><label>العنوان<input class="in" name="address"></label><label>ساعات العمل<input class="in" name="hours"></label><label>رابط إنستغرام<input class="in" name="instagram" dir="ltr"></label></form></main>
+
+<script src="data/config.js"></script>
+<script src="data/menu.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
